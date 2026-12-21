@@ -1,0 +1,216 @@
+@import url("fonts.googleapis.com");
+
+body{
+	background-color: black;
+	margin: 0; padding: 0;
+	box-sizing: border-box;
+}
+
+.home{
+	background: radial-gradient(circle, #e4d5b4, #d2b48c, #9d825d);
+	background-size: cover;
+	background-position: center;
+  background-repeat: no-repeat;
+	position: fixed;
+	width: 100%;
+	height: 100%;
+}
+
+.header{
+	background-color: rgba(0,0,0,0.8);
+	color: white;
+	padding: 3px 40px;
+	position: relative;
+	box-shadow: 0px 4px 20px white;
+}
+
+.inner{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 10px;
+	max-width: 2200px;
+	margin: 0;
+	font-family: "Racing Sans One";
+}
+
+.choices {
+	display: flex;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+}
+
+.choice{ text-decoration: none;
+    color: white;
+    font-family: "Titillium Web"; 
+    font-size: 20px;
+    font-weight: bold;
+    transition: text-shadow 0.2s ease;}
+
+.choice:hover {
+    text-shadow: 0 0 6px rgba(255, 0, 0, 1),
+        0 0 15px rgba(255, 0, 0, 1),
+        0 0 30px rgba(255, 0, 0, 0.9),
+        0 0 50px rgba(255, 0, 0, 0.8); 
+}
+
+.anger2 {
+	position: fixed;
+    bottom: 0px;
+    left: 900px;
+    max-width: 400px; 
+    width: 100%;     
+    height: auto;
+    z-index: 1000;         
+    pointer-events: none; }
+
+@media (max-width: 700px) {
+    .anger2, .question { display: none; }
+}
+
+.ad {
+  position: fixed;
+  bottom: 10px;
+  left: 20px;
+  max-width: 300px; 
+  width: 100%;     
+  height: auto;
+  z-index: 20;         
+  pointer-events: none; 
+
+}
+
+.adfree {
+	font-family: "Titillium Web";
+	color: black;
+	font-size: 15px;
+	line-height: 20px;
+	position: fixed;
+    top: 60%;
+    left: 20px;
+    max-width: 300px; 
+    width: 100%;     
+    height: auto;
+    z-index: 20;         
+    pointer-events: none;
+}
+
+p {	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+	max-width: 2200px;
+	margin: 0;
+	font-family: "Titillium Web";
+	color: white;
+	position: relative;  }
+
+.yellowhead{
+	background-color: dimgray;
+	padding: 20px 5px 10px 20px;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 600px;
+	height: 300px;
+	transition: all 0.5s;
+	font-family: "Arial Black";
+	gap: 20px;
+	border: 0;
+	border-radius: 20px;
+	position: relative;
+	z-index: 2;
+}
+
+.empty { font-family: "Titillium Web"; }
+
+.yellowhead textarea { line-height: 15px;
+	padding: 12px 12px; box-sizing: border-box; width: 100%;}
+
+.yellowhead textarea::placeholder {text-align: left; color: black; }
+
+#note { background-color: rgba(255,255,255,0.5); border: 0; 
+	height: 230px; width: 100%; max-width: 580px;
+	border-radius: 20px;}
+
+#note:focus{ outline: none; }
+
+.submit{background-color: #d2b48c; color: black; 
+	border-radius: 10px; border: 0; 
+	width: 10%; height: 10%; position: relative;
+	font-family: "Titillium Web"; display: inline-flex;
+	transition: transform 0.2s ease; }
+
+.submit:hover{
+    background-color: black;
+    color: white;
+    transform: translateY(-5px);
+}
+
+article time {
+  display: block;
+  font-size: .85rem;
+  opacity: .7;
+  color: white;
+  font-family: "Titillium Web";
+  text-align: center;
+}
+
+.delete {
+  display: block;
+  opacity: .7;
+  color: black;
+  border: none;
+  font-family: "Titillium Web";
+  text-align: center;
+  padding-left: 10px;
+  margin-top: 20px;
+
+  background-color: #d2b48c;
+  position: fixed;
+  display: inline-flex;
+  border-radius: 10px;
+  width: 10%;
+  height: 10%;
+  transition: transform 0.2s ease;
+}
+
+.delete:hover{
+    background-color: black;
+    color: white;
+    transform: translateY(-5px);
+}
+
+#entries {
+	margin: 0 auto;
+	width: 100%;
+	max-width: 600px;
+	height: auto;
+	gap: 20px;
+	border: 0;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	transition: all 0.5s;
+}
+
+#entries:empty, #empty[hidden] {
+  display: none;
+}
+
+#entries article .delete { visibility: visible; position: static; padding-top: 2px;}
+
+#entries article { width: 100%;
+  box-sizing: border-box;
+  height: auto;
+  border: 1px solid white;
+  border-radius: 20px;
+  background-color: dimgray;
+  padding: 20px 5px 10px 20px;
+  box-shadow: 0px 4px 20px gray;}
+
+#entries article time {
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}

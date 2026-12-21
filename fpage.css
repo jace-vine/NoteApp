@@ -1,0 +1,205 @@
+@import url("fonts.googleapis.com");
+
+body{
+	background-color: black;
+	background-image: url(image1.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	margin: 0; padding: 0;
+	box-sizing: border-box;
+}
+
+.home{
+	position: fixed;
+	width: 100%;
+	height: 100%;
+}
+
+.overlay{
+	background: rgba(0,0,0,0.4);
+	background-size: cover;
+	position: fixed;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+	pointer-events: none; }
+
+.lights {   
+	display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: contain;
+    opacity: 1;
+    visibility: visible;
+    position: relative;
+    z-index: 2;
+    left: 33%; }
+
+p {	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	max-width: 3000px;
+	margin: 0;
+	font-family: "Titillium Web";
+	font-size: 30px;
+	color: white;
+	position: relative;
+	z-index: 2;  }
+
+.emotions{ padding: 100px 0px 8px 10px;
+	display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+    position: relative;
+	z-index: 2;
+
+-webkit-animation: emotions 1s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
+        animation: emotions 1s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
+}
+
+@-webkit-keyframes emotions {
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes emotions {
+  0%   { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.rage {
+	flex: 1 1 250px;
+    min-width: 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+	background: url("anger.png");
+	background-size: cover;
+	color: white;
+	text-decoration: none;
+	font-family: "Arial Black";
+	font-size: 40px;
+	border: 1px solid white;
+
+	padding: 50px 50px 50px 65px;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 300px;
+	height: 300px;
+	gap: 20px;
+	position: relative;
+	transition: transform 0.2s ease;
+	display: inline-flex;
+
+}
+
+.happy {
+	flex: 1 1 250px;
+    min-width: 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+	background: url("joy.png");
+	background-size: cover;
+	color: white;
+	text-decoration: none;
+	font-family: "Arial Black";
+	font-size: 40px;
+	border: 1px solid white;
+
+	padding: 50px 50px 50px 40px;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 300px;
+	height: 300px;
+	gap: 20px;
+	position: relative;
+	transition: transform 0.2s ease;
+	display: inline-flex;}
+
+
+.sad {
+	flex: 1 1 250px;
+    min-width: 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+	background: url("sadness.png");
+	background-size: cover;
+	color: white;
+	text-decoration: none;
+	font-family: "Arial Black";
+	font-size: 40px;
+	border: 1px solid white;
+
+	padding: 50px 50px 50px 40px;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 300px;
+	height: 300px;
+	gap: 20px;
+	position: relative;
+	transition: transform 0.2s ease;
+	display: inline-flex;}
+
+
+
+.nothing{
+	flex: 1 1 250px;
+    min-width: 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+	background: url("anxiety.png");
+	background-size: cover;
+	color: white;
+	text-decoration: none;
+	font-family: "Arial Black";
+	font-size: 40px;
+	line-height: 25px;
+	border: 1px solid white;
+
+	padding: 225px 50px 50px 35px;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 300px;
+	height: 300px;
+	gap: 20px;
+	position: relative;
+	transition: transform 0.2s ease;
+	display: inline-flex;
+	
+}
+
+.deb{
+	flex: 1 1 250px;
+    min-width: 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+	background: url("my bb.png");
+	background-size: cover;
+	color: white;
+	text-decoration: none;
+	font-family: "Arial Black";
+	font-size: 40px;
+	line-height: 30px;
+	border: 1px solid white;
+
+	padding: 30px 40px;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 300px;
+	height: 300px;
+	gap: 20px;
+	position: relative;
+	transition: transform 0.2s ease;
+	display: inline-flex;
+	
+}
+
+.rage:hover, .happy:hover, .sad:hover, .nothing:hover, .deb:hover{ background-color: white;
+    color: red;
+    transform: translateY(-20px); }
